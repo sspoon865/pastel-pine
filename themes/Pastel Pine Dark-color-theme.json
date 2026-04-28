@@ -14,7 +14,67 @@
 		"tab.inactiveBackground": "#152013",
 		"titleBar.activeBackground": "#10170F",
 		"sideBar.foreground": "#A3C4A0",
-		"activityBar.foreground": "#F4B8E4"
+		"activityBar.foreground": "#F4B8E4",
+		"statusBar.background": "#10170F",
+		"statusBar.foreground": "#A3C4A0",
+		"statusBar.noFolderBackground": "#10170F",
+		"statusBar.debuggingBackground": "#2A4227",
+		"statusBar.debuggingForeground": "#E0EBE0",
+		"menu.background": "#152013",
+		"menu.foreground": "#E0EBE0",
+		"menu.selectionBackground": "#2A4227",
+		"menu.selectionForeground": "#F4B8E4",
+		"menu.separatorBackground": "#2A4227",
+		"dropdown.background": "#152013",
+		"dropdown.foreground": "#E0EBE0",
+		"dropdown.border": "#2A4227",
+		"quickInput.background": "#152013",
+		"quickInput.foreground": "#E0EBE0",
+		"pickerGroup.foreground": "#A3C4A0",
+		// --- Tabs Background & Editor Borders ---
+		"editorGroupHeader.tabsBackground": "#10170F",
+		"editorGroupHeader.noTabsBackground": "#10170F",
+		"editorGroup.border": "#10170F",
+
+		// --- Sidebar & List Hovers (Explorer, Search, etc.) ---
+		"list.hoverBackground": "#1B2A19",
+		"list.hoverForeground": "#E0EBE0",
+		"list.activeSelectionBackground": "#2A4227",
+		"list.activeSelectionForeground": "#F4B8E4",
+		"list.inactiveSelectionBackground": "#1B2A19",
+		"list.dropBackground": "#2A4227",
+
+		// --- Buttons ---
+		"button.background": "#2A4227",
+		"button.foreground": "#E0EBE0",
+		"button.hoverBackground": "#425740",
+		"button.secondaryBackground": "#152013",
+		"button.secondaryForeground": "#A3C4A0",
+
+		// --- Input Boxes (Search, Command Palette, etc.) ---
+		"input.background": "#10170F",
+		"input.foreground": "#E0EBE0",
+		"input.border": "#2A4227",
+		"input.placeholderForeground": "#789973",
+
+		// --- Editor Widgets (Find/Replace Popup) ---
+		"editorWidget.background": "#152013",
+		"editorWidget.border": "#2A4227",
+
+		// --- Badges (Notification bubbles in the Activity Bar) ---
+		"badge.background": "#F4B8E4",
+		"badge.foreground": "#10170F",
+
+		// --- Scrollbars ---
+		"scrollbarSlider.background": "#2A422780",
+		"scrollbarSlider.hoverBackground": "#425740CC",
+		"scrollbarSlider.activeBackground": "#8BA688",
+
+		// --- Git Explorer Decorations ---
+		"gitDecoration.modifiedResourceForeground": "#F5E0A3",
+		"gitDecoration.untrackedResourceForeground": "#B5E8C5",
+		"gitDecoration.deletedResourceForeground": "#789973",
+		"gitDecoration.ignoredResourceForeground": "#425740"
 	},
 	"tokenColors": [
 		{
