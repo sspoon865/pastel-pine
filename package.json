@@ -1,0 +1,21 @@
+{
+  "name": "pastel-pine",
+  "displayName": "Pastel Pine",
+  "description": "A muted deep green dark theme with soft pastel syntax highlighting.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pastel Pine Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pastel Pine Dark-color-theme.json"
+      }
+    ]
+  }
+}
