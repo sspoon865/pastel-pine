@@ -109,7 +109,14 @@
 			}
 		},
 		{
-			"scope": ["entity.name.type", "entity.name.class", "support.type"],
+			"scope": [
+				"entity.name.type",
+				"entity.name.class",
+				"support.class",
+				"support.constant",
+				"support.type",
+				"variable.other.enummember"
+			],
 			"settings": {
 				"foreground": "#D6C2F0"
 			}
@@ -149,12 +156,6 @@
 			"settings": {
 				"foreground": "#CDEBE0",
 				"fontStyle": "italic bold"
-			}
-		},
-		{
-			"scope": ["support.class", "support.constant", "variable.other.enummember"],
-			"settings": {
-				"foreground": "#D6C2F0"
 			}
 		}
 	]

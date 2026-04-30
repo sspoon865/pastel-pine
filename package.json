@@ -2,7 +2,7 @@
 	"name": "pastel-pine",
 	"displayName": "Pastel Pine",
 	"description": "A muted deep green dark theme with soft pastel syntax highlighting.",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/sspoon865/pastel-pine"
