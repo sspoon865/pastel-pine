@@ -109,13 +109,18 @@
 			}
 		},
 		{
+			"scope": ["variable.other.enummember", "variable.other.constant.property"],
+			"settings": {
+				"foreground": "#9DBF9E"
+			}
+		},
+		{
 			"scope": [
 				"entity.name.type",
 				"entity.name.class",
 				"support.class",
 				"support.constant",
-				"support.type",
-				"variable.other.enummember"
+				"support.type"
 			],
 			"settings": {
 				"foreground": "#D6C2F0"
