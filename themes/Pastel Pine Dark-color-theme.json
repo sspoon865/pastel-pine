@@ -150,6 +150,12 @@
 				"foreground": "#CDEBE0",
 				"fontStyle": "italic bold"
 			}
+		},
+		{
+			"scope": ["support.class", "support.constant", "variable.other.enummember"],
+			"settings": {
+				"foreground": "#D6C2F0"
+			}
 		}
 	]
 }
